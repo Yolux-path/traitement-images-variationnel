@@ -42,7 +42,7 @@ La TV fait mieux que Tikhonov à tous les niveaux de bruit, et λ_opt diminue qu
 
 ![λ optimal selon le bruit](figures/lambda_opt_bruit.png)
 
-À σ = 30, avec λ et ε réglés pour chacune, la TV (RMSE 11,5) et $\phi_2$ (11,4) sont à égalité, devant $\phi_1$ (12,2).
+À σ = 30, avec λ et ε réglés pour chacune, la TV (RMSE 11,4 à λ_opt = 0,043 ; 11,5 à λ = 0,04 sur la grille plus grossière de cette comparaison) et $\phi_2$ (11,4) sont à égalité, devant $\phi_1$ (12,2).
 
 ### Déconvolution TV
 
